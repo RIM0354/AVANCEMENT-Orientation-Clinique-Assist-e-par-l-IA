@@ -1,0 +1,15 @@
+
+langgraph
+langchain
+langchain-core
+langchain-openai 
+
+fastapi
+uvicorn
+pydantic
+
+
+mcp
+
+streamlit
+requests 
